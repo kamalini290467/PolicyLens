@@ -1,0 +1,7 @@
+streamlit>=1.40
+numpy>=1.26
+requests>=2.31
+sentence-transformers>=2.7     # semantic embeddings (recommended; app falls back to offline TF-IDF if missing)
+faiss-cpu>=1.8                 # vector index (optional; falls back to NumPy cosine search)
+pypdf>=4.0                     # optional: PDF uploads
+python-docx>=1.1               # optional: DOCX uploads

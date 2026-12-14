@@ -1,0 +1,4 @@
+# Lightweight install (no PyTorch download). Uses the offline TF-IDF embedder + NumPy index.
+streamlit>=1.40
+numpy>=1.26
+requests>=2.31
